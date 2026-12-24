@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<content id="renab_kuda_target_guard" name="Renab - KUDA Target Guard" author="Renab" version="001" date="2026-12-24" enabled="0" save="0" description="Clear invalid attack target references during KUDA order inspection. Tested with KUDA 8.03.">
+  <dependency id="DeadAirAITweaks_kuerteeAttackAITweaks" version="803"/>
+</content>

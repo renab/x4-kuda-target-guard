@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<diff>
+  <!-- Discard a retired component before KUDA resolves its defensible owner.
+       Keep the original order, including its target parameters, untouched. -->
+  <add sel="/aiscript/interrupts/library/actions[@name='kAAIT_GetOrderProfileIdAndAttackTarget']//do_if[@value='$kAAIT_result_attackTarget and $kAAIT_result_attackTarget.defensible']" pos="before">
+    <do_if value="not @$kAAIT_result_attackTarget.exists">
+      <set_value name="$kAAIT_result_attackTarget" exact="null"/>
+    </do_if>
+  </add>
+</diff>
